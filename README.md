@@ -17,5 +17,5 @@ Me encanta el desarrollo web y trabajar en equipo.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📫 Contacto
-- LinkedIn: (https://linkedin.com/in/tu-perfil)](https://www.linkedin.com/in/norlin-chac%C3%B3n-605434323/)
+- LinkedIn: https://linkedin.com/in/tu-perfil)](https://www.linkedin.com/in/norlin-chac%C3%B3n-605434323/
 - Correo: norlinpaola2@gmail.com
