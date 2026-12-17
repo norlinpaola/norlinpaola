@@ -6,7 +6,6 @@ Me encanta el desarrollo web y trabajar en equipo.
 ## 🌱 Ahora mismo
 - Aprendiendo y practicando desarrollo web 
 - Construyendo mi portafolio en GitHub
-- Colaborando en proyectos web con mi equipo
 
 ## 🛠️ Tecnologías
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
